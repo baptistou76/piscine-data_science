@@ -38,6 +38,8 @@ try:
     plt.plot(range(1, 11), wss)
     plt.xlabel("Number of clusters")
     plt.title("The Elbow Method")
+    plt.grid(True)
+    plt.yticks(range(50000, 250001, 50000))
     plt.show()
 except Exception as e:
     print(f"Error: {e}")
